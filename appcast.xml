@@ -4,11 +4,11 @@
         <title>Harmony</title>
         <item>
             <title>1.2</title>
-            <pubDate>Sun, 13 Dec 2026 12:36:18 +0200</pubDate>
-            <sparkle:version>104</sparkle:version>
+            <pubDate>Sun, 13 Dec 2026 13:35:21 +0200</pubDate>
+            <sparkle:version>105</sparkle:version>
             <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ikoplast/harmony-releases/releases/download/v1.2-104/Harmony-1.2-104.dmg" length="7740975" type="application/octet-stream" sparkle:edSignature="cL8Is7z7OuZXH/yhLmozP1s4ZJOkf4e3TFfp0aI+PnTOB+rK68S/b4j2uic8V++05TA+ay7MlAtZ6cwJ4soSAA=="/>
+            <enclosure url="https://github.com/ikoplast/harmony-releases/releases/download/v1.2-105/Harmony-1.2-105.dmg" length="7757028" type="application/octet-stream" sparkle:edSignature="vGan9RCXCLGC9FMRtOa0I3x0eiRw/0B+5TCZLKlx+oUL/iX0IFi+okGz/FruiJNF/Armiskvio0CzZ5M7VwTCQ=="/>
         </item>
     </channel>
 </rss>
